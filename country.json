@@ -1,0 +1,566 @@
+{
+  "name": "Madagascar",
+  "slug": "madagascar",
+  "iso2": "MG",
+  "accent": "#FC3D32",
+  "capital": "Antananarivo",
+  "officialName": "Republic of Madagascar",
+  "tagline": "Antananarivo desks under the re-foundation council, not a normal cabinet",
+  "population": "≈31 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Malagasy",
+    "French"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "The re-foundation council is named instead of a fictional normal presidency",
+    "Public health and national education steps kept on the ministries that still run them",
+    "Region and district routing for Antananarivo, Toamasina, and Antsirabe"
+  ],
+  "priorityServices": [
+    "public-health",
+    "national-education",
+    "economy-finance",
+    "interior",
+    "agriculture-livestock",
+    "population-social"
+  ],
+  "nationalFocus": "Telling residents which transitional office holds power, and which ministry still issues the health, school, or civil-status paper.",
+  "geo": {
+    "levels": [
+      "Region",
+      "District",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Analamanga",
+        "districts": [
+          {
+            "name": "Antananarivo Renivohitra",
+            "areas": [
+              "Antaninarenina",
+              "Isotry",
+              "Analakely"
+            ]
+          },
+          {
+            "name": "Antananarivo Atsimondrano",
+            "areas": [
+              "Ambohimangakely",
+              "Tanjombato",
+              "Andoharanofotsy"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Atsinanana",
+        "districts": [
+          {
+            "name": "Toamasina I",
+            "areas": [
+              "Tanambao",
+              "Ankirihiry",
+              "Barikadimy"
+            ]
+          },
+          {
+            "name": "Brickaville",
+            "areas": [
+              "Brickaville",
+              "Andevoranto",
+              "Ranomafana"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vakinankaratra",
+        "districts": [
+          {
+            "name": "Antsirabe I",
+            "areas": [
+              "Antsenakely",
+              "Antsirabe Centre",
+              "Mahazoarivo"
+            ]
+          },
+          {
+            "name": "Antsirabe II",
+            "areas": [
+              "Ambohibary",
+              "Manandona",
+              "Ibity"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Haute Matsiatra",
+        "districts": [
+          {
+            "name": "Fianarantsoa I",
+            "areas": [
+              "Ambalavato",
+              "Anjoma",
+              "Ambatomena"
+            ]
+          },
+          {
+            "name": "Ambalavao",
+            "areas": [
+              "Ambalavao",
+              "Sendrisoa",
+              "Anjoma"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Boeny",
+        "districts": [
+          {
+            "name": "Mahajanga I",
+            "areas": [
+              "Mahajanga Centre",
+              "Tsararano",
+              "Mahabibo"
+            ]
+          },
+          {
+            "name": "Marovoay",
+            "areas": [
+              "Marovoay",
+              "Ankazomborona",
+              "Tsararano"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Diana",
+        "districts": [
+          {
+            "name": "Antsiranana I",
+            "areas": [
+              "Antsiranana Centre",
+              "Tanambao",
+              "Scama"
+            ]
+          },
+          {
+            "name": "Ambanja",
+            "areas": [
+              "Ambanja",
+              "Ankingameloka",
+              "Djangoa"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Transitional republic. A Council of the Presidency for the Re-Foundation of the Republic holds the presidency after the break in the previous constitutional order. A prime minister heads the government that still runs the ministries.",
+  "executive": "Michael Randrianirina presides over the Council of the Presidency for the Re-Foundation of the Republic and is listed as president. Prime Minister Mamitiana Rajaonarison heads the government. Verified 2 December 2026. This is a transitional arrangement, not an ordinary elected cabinet.",
+  "repoDescription": "Madagascar citizen desk for the transitional presidency of Michael Randrianirina, the Ministry of Public Health, and the ministries that still issue papers.",
+  "sources": [
+    "https://www.presidence.gov.mg/",
+    "https://en.wikipedia.org/wiki/Council_of_the_Presidency_for_the_Re-Foundation_of_the_Republic_of_Madagascar"
+  ],
+  "ministries": [
+    {
+      "slug": "public-health",
+      "name": "Ministry of Public Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Public Health still runs CHU hospitals and basic health centers under the transitional government.",
+      "services": [
+        {
+          "name": "Basic health center file",
+          "description": "A patient opens a file at a centre de santé de base Residents of Madagascar file this with Ministry of Public Health."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "A basic center refers a patient to the regional hospital Residents of Madagascar file this with Ministry of Public Health."
+        },
+        {
+          "name": "Vaccination booklet",
+          "description": "A center updates a child's vaccination booklet Residents of Madagascar file this with Ministry of Public Health."
+        }
+      ],
+      "commonIssues": [
+        "In Madagascar, which counter accepts Basic health center file when the applicant lives outside the main city",
+        "A Hospital referral file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Vaccination booklet after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Basic health center file packet, matching the civil identity record.",
+        "Scan Hospital referral supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Basic health center file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient opens a file at a centre de santé de base Residents of Madagascar file this with Ministry of Public Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Basic health center file form must match the identity document Madagascar already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Basic health center file at Ministry of Public Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "national-education",
+      "name": "Ministry of National Education",
+      "icon": "GraduationCap",
+      "description": "National Education still runs public schools and examinations while the presidency is transitional.",
+      "services": [
+        {
+          "name": "Public school place",
+          "description": "Parents seek a place in a public school Residents of Madagascar file this with Ministry of National Education."
+        },
+        {
+          "name": "CEPE or baccalaureate result",
+          "description": "A candidate requests an examination result Residents of Madagascar file this with Ministry of National Education."
+        },
+        {
+          "name": "School transfer",
+          "description": "A pupil moving regions asks for a transfer paper Residents of Madagascar file this with Ministry of National Education."
+        }
+      ],
+      "commonIssues": [
+        "In Madagascar, which counter accepts Public school place when the applicant lives outside the main city",
+        "A CEPE or baccalaureate result file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on School transfer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public school place packet, matching the civil identity record.",
+        "Scan CEPE or baccalaureate result supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Madagascar file this with Ministry of National Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public school place form must match the identity document Madagascar already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public school place at Ministry of National Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "economy-finance",
+      "name": "Ministry of Economy and Finance",
+      "icon": "Banknote",
+      "description": "Economy and Finance collects taxes and customs duties through the revenue offices that are still operating.",
+      "services": [
+        {
+          "name": "NIF tax number",
+          "description": "A business obtains the numéro d'identification fiscale Residents of Madagascar file this with Ministry of Economy and Finance."
+        },
+        {
+          "name": "Tax declaration",
+          "description": "A taxpayer files the declaration the revenue office requires Residents of Madagascar file this with Ministry of Economy and Finance."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "An importer files a customs declaration at Toamasina or another port Residents of Madagascar file this with Ministry of Economy and Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Madagascar, which counter accepts NIF tax number when the applicant lives outside the main city",
+        "A Tax declaration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Customs declaration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the NIF tax number packet, matching the civil identity record.",
+        "Scan Tax declaration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "NIF tax number",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A business obtains the numéro d'identification fiscale Residents of Madagascar file this with Ministry of Economy and Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the NIF tax number form must match the identity document Madagascar already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge NIF tax number at Ministry of Economy and Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of the Interior",
+      "icon": "Shield",
+      "description": "The Interior ministry keeps civil status and supervises regions and districts Residents of Madagascar use Ministry of the Interior for this work.",
+      "services": [
+        {
+          "name": "Civil status certificate",
+          "description": "A person requests a birth or marriage certificate from civil status Residents of Madagascar file this with Ministry of the Interior."
+        },
+        {
+          "name": "National identity card",
+          "description": "Citizens apply for the national identity card Residents of Madagascar file this with Ministry of the Interior."
+        },
+        {
+          "name": "Residence certificate",
+          "description": "A fokontany or district confirms residence Residents of Madagascar file this with Ministry of the Interior."
+        }
+      ],
+      "commonIssues": [
+        "In Madagascar, which counter accepts Civil status certificate when the applicant lives outside the main city",
+        "A National identity card file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Residence certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Civil status certificate packet, matching the civil identity record.",
+        "Scan National identity card supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Civil status certificate",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person requests a birth or marriage certificate from civil status Residents of Madagascar file this with Ministry of the Interior."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Civil status certificate form must match the identity document Madagascar already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Civil status certificate at Ministry of the Interior and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-livestock",
+      "name": "Ministry of Agriculture and Livestock",
+      "icon": "Wheat",
+      "description": "Agriculture and Livestock still registers farmers and veterinary movements Residents of Madagascar use Ministry of Agriculture and Livestock for this work.",
+      "services": [
+        {
+          "name": "Farmer card",
+          "description": "A farmer updates the farmer card Residents of Madagascar file this with Ministry of Agriculture and Livestock."
+        },
+        {
+          "name": "Rice-season input list",
+          "description": "A grower checks the seasonal input list Residents of Madagascar file this with Ministry of Agriculture and Livestock."
+        },
+        {
+          "name": "Cattle movement permit",
+          "description": "A herder obtains a movement permit Residents of Madagascar file this with Ministry of Agriculture and Livestock."
+        }
+      ],
+      "commonIssues": [
+        "In Madagascar, which counter accepts Farmer card when the applicant lives outside the main city",
+        "A Rice-season input list file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Cattle movement permit after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Farmer card packet, matching the civil identity record.",
+        "Scan Rice-season input list supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Farmer card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer updates the farmer card Residents of Madagascar file this with Ministry of Agriculture and Livestock."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Farmer card form must match the identity document Madagascar already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Farmer card at Ministry of Agriculture and Livestock and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "population-social",
+      "name": "Ministry of Population and Social Protection",
+      "icon": "HandHeart",
+      "description": "Population and Social Protection handles social transfers and civil-protection cases that are still being paid.",
+      "services": [
+        {
+          "name": "Social transfer query",
+          "description": "A household asks whether a social transfer is still being paid Residents of Madagascar file this with Ministry of Population and Social Protection."
+        },
+        {
+          "name": "Vulnerability list",
+          "description": "A commune asks how a household is added to a vulnerability list Residents of Madagascar file this with Ministry of Population and Social Protection."
+        },
+        {
+          "name": "Child protection report",
+          "description": "A community reports a child-protection case Residents of Madagascar file this with Ministry of Population and Social Protection."
+        }
+      ],
+      "commonIssues": [
+        "In Madagascar, which counter accepts Social transfer query when the applicant lives outside the main city",
+        "A Vulnerability list file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Child protection report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Social transfer query packet, matching the civil identity record.",
+        "Scan Vulnerability list supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Social transfer query",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household asks whether a social transfer is still being paid Residents of Madagascar file this with Ministry of Population and Social Protection."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Social transfer query form must match the identity document Madagascar already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Social transfer query at Ministry of Population and Social Protection and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy",
+      "icon": "Zap",
+      "description": "The energy ministry sets policy for JIRAMA, the utility that bills power and water in the cities.",
+      "services": [
+        {
+          "name": "JIRAMA connection",
+          "description": "A household applies for a JIRAMA power connection Residents of Madagascar file this with Ministry of Energy."
+        },
+        {
+          "name": "Bill dispute",
+          "description": "A subscriber disputes a JIRAMA bill Residents of Madagascar file this with Ministry of Energy."
+        },
+        {
+          "name": "Outage report",
+          "description": "A district reports an outage Residents of Madagascar file this with Ministry of Energy."
+        }
+      ],
+      "commonIssues": [
+        "In Madagascar, which counter accepts JIRAMA connection when the applicant lives outside the main city",
+        "A Bill dispute file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Outage report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the JIRAMA connection packet, matching the civil identity record.",
+        "Scan Bill dispute supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "JIRAMA connection",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household applies for a JIRAMA power connection Residents of Madagascar file this with Ministry of Energy."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the JIRAMA connection form must match the identity document Madagascar already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge JIRAMA connection at Ministry of Energy and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "public-works",
+      "name": "Ministry of Public Works",
+      "icon": "Bus",
+      "description": "Public Works licenses transport and maintains national roads Residents of Madagascar use Ministry of Public Works for this work.",
+      "services": [
+        {
+          "name": "Driving licence",
+          "description": "Drivers apply for or renew a driving licence Residents of Madagascar file this with Ministry of Public Works."
+        },
+        {
+          "name": "Vehicle papers",
+          "description": "Owners update vehicle papers Residents of Madagascar file this with Ministry of Public Works."
+        },
+        {
+          "name": "Road cut report",
+          "description": "A district reports a cut national road Residents of Madagascar file this with Ministry of Public Works."
+        }
+      ],
+      "commonIssues": [
+        "In Madagascar, which counter accepts Driving licence when the applicant lives outside the main city",
+        "A Vehicle papers file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Road cut report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Driving licence packet, matching the civil identity record.",
+        "Scan Vehicle papers supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Driving licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Drivers apply for or renew a driving licence Residents of Madagascar file this with Ministry of Public Works."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Driving licence form must match the identity document Madagascar already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Driving licence at Ministry of Public Works and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
